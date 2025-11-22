@@ -1,0 +1,7 @@
+---
+period: 500
+cellSize: 1000
+rows: 6
+cols: 6
+cellRows: 4
+withLogs: false
